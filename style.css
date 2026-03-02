@@ -1,0 +1,107 @@
+:root {
+  --accent: #00c8ff;
+  --accent-soft: rgba(0,200,255,0.12);
+  --fg: #ffffff;
+  --fg-dim: #8fbfd6;
+}
+
+/* GLOBAL CURSOR */
+body {
+  background: #000;
+  margin: 0;
+  font-family: "Press Start 2P", monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+
+  cursor: url("https://s0lacewontdie.fly.dev/thumbs/cursor.png") 0 0, auto;
+}
+
+a, button, .main-btn:hover {
+  cursor: url("https://s0lacewontdie.fly.dev/thumbs/cursor.png") 0 0, pointer;
+}
+
+.home-wrap {
+  width: 100%;
+  max-width: 720px;
+  padding: 32px;
+  text-align: center;
+}
+
+/* TITLE */
+.home-title {
+  font-size: 48px;
+  font-weight: 800;
+  color: var(--fg);
+}
+
+/* INLINE VERSION */
+.home-version-inline {
+  font-size: 10px;
+  color: var(--fg-dim);
+}
+
+/* STATUS ROW */
+.home-status {
+  margin-top: 18px;
+  font-size: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  color: var(--fg-dim);
+}
+
+.home-status #clock {
+  color: var(--fg);
+}
+
+.home-status #battery {
+  color: var(--accent);
+}
+
+.status-sep {
+  opacity: 0.4;
+}
+
+/* BUTTONS */
+.proxy-wrap {
+  margin-top: 28px;
+}
+
+.button-row {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+}
+
+.main-btn {
+  padding: 18px 22px;
+  font-size: 10px;
+  color: var(--fg);
+  text-decoration: none;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.03);
+  border: 2px solid color-mix(in srgb, var(--accent) 55%, transparent);
+  transition: 0.2s ease;
+}
+
+.main-btn:hover {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 22%, transparent);
+}
+
+/* VISITORS */
+.visitor-meta {
+  margin-top: 36px;
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  font-size: 10px;
+  color: var(--fg-dim);
+}
+
+.visitor-meta span {
+  color: var(--accent);
+}
